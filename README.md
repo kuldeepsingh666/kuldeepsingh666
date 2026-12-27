@@ -14,7 +14,7 @@
 AI Engineer and Data Scientist with ~3 years of experience building production multi-agent systems, document intelligence pipelines, and RAG architectures on AWS Bedrock and Google Cloud Run.
 
 **Current focus**
-- Multi-agent statistical analytics copilot over 100+ PostgreSQL tables on AWS Bedrock
+- Multi-agent statistical analytics copilot over a database of 100+ tables, on AWS Bedrock
 - AI agent that flags missing signatures and tick marks in 500+ page drug manufacturing PDFs
 - Migrating the vector database from Weaviate to Qdrant
 
@@ -27,9 +27,9 @@ AI Engineer and Data Scientist with ~3 years of experience building production m
 ### Experience
 
 #### Data Scientist (AI Engineer) — Aventior
-<sub>Apr 2026 – Present · AWS Bedrock · PostgreSQL · Qdrant · Langfuse · VLM OCR</sub>
+<sub>Apr 2026 – Present · AWS Bedrock · Qdrant · Langfuse · VLM OCR</sub>
 
-- Architected a multi-agent statistical analytics copilot on AWS Bedrock that creates chart visualizations and answers statistical queries across 100+ PostgreSQL tables, with Langfuse audit trails.
+- Architected a multi-agent statistical analytics copilot on AWS Bedrock that creates chart visualizations and answers statistical queries across a database of 100+ tables, with Langfuse audit trails.
 - Migrated single-pass VLM OCR (67% accuracy, 15-20 false positives) to an agentic two-pass verification system for handwritten GMP forms, reaching 92% accuracy and 1 false positive.
 - Building an AI agent that parses 500+ page drug manufacturing PDFs to automatically flag missing signatures and tick marks.
 - Migrated GenAI and VLM workloads from self-managed EC2 to Amazon Bedrock (~50-60% lower cost and 5-10x concurrency on VLM OCR), and moving vector storage from Weaviate to Qdrant.
@@ -59,32 +59,6 @@ AI Engineer and Data Scientist with ~3 years of experience building production m
 | **Databases & Vector DBs** | PostgreSQL, Qdrant, SQLite, Redis (caching) |
 | **Cloud & DevOps** | AWS (Bedrock, EC2, S3, Lambda), Google Cloud (Cloud Run), Docker, GitHub Actions, Linux, Bash |
 | **Observability** | Langfuse, Tracing, Experiment Tracking, Prompt Evaluation |
-
-### GitHub Analytics
-
-<p align="center">
-  <!-- Stats card: delete this <picture> block to hide it -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kuldeepsingh666&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&ring_color=58A6FF&rank_icon=github">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kuldeepsingh666&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F6F8FA&title_color=0969DA&icon_color=0969DA&text_color=1F2328&ring_color=0969DA&rank_icon=github">
-    <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=kuldeepsingh666&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&ring_color=58A6FF&rank_icon=github" width="49%">
-  </picture>
-  <!-- Top languages card -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeepsingh666&layout=compact&langs_count=6&hide=html%2Ccss&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=E6EDF3">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeepsingh666&layout=compact&langs_count=6&hide=html%2Ccss&hide_border=true&bg_color=F6F8FA&title_color=0969DA&text_color=1F2328">
-    <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeepsingh666&layout=compact&langs_count=6&hide=html%2Ccss&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=E6EDF3" width="44%">
-  </picture>
-</p>
-
-<p align="center">
-  <!-- Contribution streak card -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kuldeepsingh666&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=E6EDF3">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=kuldeepsingh666&hide_border=true&background=F6F8FA&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&sideLabels=1F2328&currStreakNum=1F2328&sideNums=1F2328&dates=1F2328">
-    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=kuldeepsingh666&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=E6EDF3" width="62%">
-  </picture>
-</p>
 
 ### Education
 
